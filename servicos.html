@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ConstruOfenc | Serviços</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header>
+    <h1>ConstruOfenc</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre nós</a>
+      <a href="servicos.html">Serviços</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="admin.html">Administração</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Os nossos serviços</h2>
+    <table id="tabelaServicos">
+      <thead>
+        <tr><th>Serviço</th><th>Preço por m² (MT)</th><th>Contratar</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Alvenaria</td><td>1200</td><td><a href="#solicitar">Contratar</a></td></tr>
+        <tr><td>Pintura</td><td>250</td><td><a href="#solicitar">Contratar</a></td></tr>
+        <tr><td>Instalação elétrica</td><td>600</td><td><a href="#solicitar">Contratar</a></td></tr>
+        <tr><td>Canalização</td><td>550</td><td><a href="#solicitar">Contratar</a></td></tr>
+        <tr><td>Cobertura</td><td>1500</td><td><a href="#solicitar">Contratar</a></td></tr>
+      </tbody>
+    </table>
+
+    <div class="caixa">
+      <div>
+        <h2>Simulador de orçamento</h2>
+        <form id="formOrcamento">
+          <label for="servico">Serviço:</label>
+          <select id="servico" name="servico">
+            <option value="0">Escolha um serviço</option>
+            <option value="1200">Alvenaria</option>
+            <option value="250">Pintura</option>
+            <option value="600">Instalação elétrica</option>
+            <option value="550">Canalização</option>
+            <option value="1500">Cobertura</option>
+          </select>
+          <label for="area">Área (m²):</label>
+          <input type="number" id="area" name="area" placeholder="Ex.: 50">
+          <button type="submit">Calcular</button>
+        </form>
+        <p id="resultado"></p>
+        <p>Quer contratar este serviço? <a href="#solicitar">Solicite aqui</a>.</p>
+      </div>
+      <img src="img/ferramentas.svg" alt="Capacete e régua sobre uma bancada">
+    </div>
+
+    <div class="caixa" id="solicitar">
+      <div>
+        <h2>Solicitar um serviço</h2>
+        <form id="formPedido">
+          <label for="pNome">Nome:</label>
+          <input type="text" id="pNome" name="nome" placeholder="O seu nome">
+
+          <label for="pTelefone">Telefone (9 dígitos):</label>
+          <input type="tel" id="pTelefone" name="telefone" placeholder="841234567" maxlength="9">
+
+          <label for="pServico">Serviço pretendido:</label>
+          <select id="pServico" name="servico">
+            <option value="">Escolha um serviço</option>
+            <option value="Alvenaria">Alvenaria</option>
+            <option value="Pintura">Pintura</option>
+            <option value="Instalação elétrica">Instalação elétrica</option>
+            <option value="Canalização">Canalização</option>
+            <option value="Cobertura">Cobertura</option>
+          </select>
+
+          <label for="pArea">Área (m²):</label>
+          <input type="number" id="pArea" name="area" placeholder="Ex.: 50">
+
+          <button type="submit">Solicitar serviço</button>
+        </form>
+        <p id="resultadoPedido"></p>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2026 ConstruOfenc, Beira, Moçambique</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
