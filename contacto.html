@@ -14,6 +14,7 @@
       <a href="sobre.html">Sobre nós</a>
       <a href="servicos.html">Serviços</a>
       <a href="contacto.html">Contacto</a>
+      <a href="admin.html">Administração</a>
     </nav>
   </header>
   <main>
@@ -28,14 +29,16 @@
           <input type="email" id="email" name="email" placeholder="nome@exemplo.com">
 
           <label for="telefone">Telefone (9 dígitos):</label>
-          <input type="tel" id="telefone" name="telefone" placeholder="841234567">
+          <input type="tel" id="telefone" name="telefone" placeholder="841234567" maxlength="9">
 
           <label for="tipo">Tipo de obra:</label>
           <select id="tipo" name="tipo">
             <option value="">Escolha</option>
-            <option value="nova">Construção nova</option>
-            <option value="reabilitacao">Reabilitação</option>
-            <option value="pintura">Pintura</option>
+            <option value="Alvenaria">Alvenaria</option>
+            <option value="Pintura">Pintura</option>
+            <option value="Instalação elétrica">Instalação elétrica</option>
+            <option value="Canalização">Canalização</option>
+            <option value="Cobertura">Cobertura</option>
           </select>
 
           <label for="data">Data prevista:</label>
@@ -52,7 +55,7 @@
         <h2>Contactos</h2>
         <ul>
           <li>Endereço: Beira</li>
-          <li>Telefone: 872613543</li>
+          <li>Telefone: 841234567</li>
           <li>Email: geral@construofenc.example</li>
           <li>Horário: segunda a sexta, 8h às 17h</li>
         </ul>
