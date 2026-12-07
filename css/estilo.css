@@ -42,6 +42,8 @@ img:hover { opacity: 0.8; }
 
 button { background-color: #f2a900; border: none; padding: 10px 18px; margin-top: 10px; border-radius: 6px; cursor: pointer; }
 button:hover { background-color: #c98c00; }
+.perigo { background-color: #d9534f; color: white; }
+.perigo:hover { background-color: #b52b27; }
 
 table { width: 100%; border-collapse: collapse; background-color: white; }
 th, td { padding: 10px; border: 1px solid #ccc; text-align: left; }
@@ -49,8 +51,13 @@ th, td { padding: 10px; border: 1px solid #ccc; text-align: left; }
 label { display: block; margin-top: 10px; }
 input, select, textarea { width: 100%; padding: 8px; border: 1px solid gray; border-radius: 6px; }
 
-#resultado { font-weight: bold; }
-#erro { color: red; }
+#resultado, #resultadoPedido { font-weight: bold; }
+#erro, #erroLogin { color: red; }
+
+/* Painel administrativo */
+#painel { display: none; }
+.barra { display: flex; justify-content: space-between; align-items: center; }
+.rolagem { overflow-x: auto; }
 
 footer { background-color: #2b2b2b; color: white; text-align: center; padding: 15px; }
 
