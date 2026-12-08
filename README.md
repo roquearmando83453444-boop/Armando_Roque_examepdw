@@ -9,4 +9,4 @@ HTML, CSS e JavaScript.
 **Funcionalidade do cenário:** na página `servicos.html` o cliente simula o
 orçamento de uma obra e pode solicitar o serviço. Os pedidos e as mensagens de
 contacto ficam guardados no navegador (localStorage) e podem ser consultados na
-página `admin.html` (utilizador: admin, senha: 1234).
+página `admin.html` (utilizador: ofenc, senha: 872613).
