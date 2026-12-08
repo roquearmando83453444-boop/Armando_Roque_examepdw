@@ -68,6 +68,7 @@ footer a { color: #f2a900; }
 }
 @media (max-width: 600px) {
   header { flex-direction: column; }
+  nav { text-align: center; }
   .caixa { flex-direction: column; }
   .caixa img { width: 100%; }
   .grelha { grid-template-columns: 1fr; }
